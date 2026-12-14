@@ -2,6 +2,13 @@
 
 English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Bahasa Indonesia](README.id.md) | [한국어](README.ko.md)
 
+> **About this fork.** `twitterapi-io/last30days-x` is a fork of [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) by Matt Van Horn, under the same [MIT License](LICENSE); all credit for the skill goes to the original author and contributors. The fork adds one optional X/Twitter search backend: set `TWITTERAPI_IO_API_KEY` (get a key at [twitterapi.io](https://twitterapi.io/?utm_source=skill&utm_medium=last30days_x)) and X search runs over a REST API with no browser cookies. Everything else follows upstream. The same change is proposed upstream in [mvanhorn/last30days-skill#1822](https://github.com/mvanhorn/last30days-skill/pull/1822); once it is merged, prefer the upstream skill.
+>
+> ```
+> npx skills add twitterapi-io/last30days-x
+> echo 'TWITTERAPI_IO_API_KEY=your_key' >> ~/.config/last30days/.env
+> ```
+
 <p align="center">
   <img src="media/pr-assets/last30days-ad.gif" width="720" alt="last30days - the #1 agentic social search engine that searches people, not editors" />
 </p>
